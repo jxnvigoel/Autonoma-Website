@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonoma: say the idea, ten robots build it</title>
+<meta name="description" content="Autonoma is a team of ten AI agents that plans, designs, codes and tests your app, and asks you before every big decision. Launching soon.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E42527'/%3E%3Cpath d='M16 8l7 16h-4l-1.200-3h-3.600L13 24H9zm0 6l-1.100 4h2.200z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("seen"))document.documentElement.classList.add("seen")}catch(e){}</script>
+</head>
+<body>
+<div class="load" id="load" aria-hidden="true"><div><i>A</i><p class="name"><span style="--i:0;--c:#5B9BFF">A</span><span style="--i:1;--c:#C084FC">u</span><span style="--i:2;--c:#2DD496">t</span><span style="--i:3;--c:#2CCFE8">o</span><span style="--i:4;--c:#FFD23F">n</span><span style="--i:5;--c:#FF9142">o</span><span style="--i:6;--c:#FF6464">m</span><span style="--i:7;--c:#AD8BFF">a</span></p><p class="tag">Autonomous AI Product Company</p><div class="line"><b></b></div></div></div>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bot" viewBox="0 0 84 100">
+  <path d="M42 8v10" stroke="#AEB7C4" stroke-width="3" stroke-linecap="round"/><circle cx="42" cy="7" r="5" fill="var(--c)" stroke="#111" stroke-width="1.500"/>
+  <rect x="5" y="28" width="8" height="18" rx="4" fill="var(--c)" stroke="#111" stroke-width="1.500"/><rect x="71" y="28" width="8" height="18" rx="4" fill="var(--c)" stroke="#111" stroke-width="1.500"/>
+  <rect x="10" y="16" width="64" height="46" rx="16" fill="#F1F4F8" stroke="#111" stroke-width="1.500"/><rect x="18" y="24" width="48" height="30" rx="11" fill="#111"/>
+  <g class="look" fill="var(--c)" stroke="var(--c)"><g class="open"><rect x="28" y="32" width="9" height="13" rx="4.500" stroke="none"/><rect x="47" y="32" width="9" height="13" rx="4.500" stroke="none"/></g><g class="shut" fill="none" stroke-width="3" stroke-linecap="round"><path d="M27 39h10M47 39h10"/></g></g>
+  <rect x="35" y="61" width="14" height="7" fill="#AEB7C4"/><path d="M8 100V84q0-17 17-17h34q17 0 17 17v16z" fill="#F1F4F8" stroke="#111" stroke-width="1.500"/><circle cx="42" cy="81" r="5" fill="var(--c)"/>
+</symbol></svg>
+
+<header class="pill"><a class="brand" href="#main"><i>A</i>Autonoma</a><nav aria-label="Main"><a href="#how">How it works</a><a href="#app">The app</a><a href="#team">The team</a></nav><a class="go" href="preview.html">Preview app</a></header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-in">
+      <h1>Say the idea. <br>Ten robots <span style="white-space:nowrap">build it.</span></h1>
+      <p>Autonoma is a team of AI agents on your computer. They plan, design, code and test your app, and they ask you before every big decision. <b style="white-space:nowrap">Launching soon.</b></p>
+      <form id="idea">
+        <label for="idea-in">What would you build?</label>
+        <div><input id="idea-in" maxlength="32" autocomplete="off" placeholder="Recipe planner"><button type="submit">Show me</button></div>
+        <small id="idea-note">Just a preview. Your idea stays on this page and nothing is built yet.</small>
+      </form>
+    </div>
+    <div class="crowd">
+    <button type="button" style="--c:#5B9BFF;--i:0" aria-label="Business Analyst: Interviews you and writes down what you need."><span class="say"><b>Business Analyst</b>Interviews you and writes down what you need.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#C084FC;--i:1" aria-label="Product Manager: Turns your answers into a product spec."><span class="say"><b>Product Manager</b>Turns your answers into a product spec.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#2DD496;--i:2" aria-label="Solution Architect: Designs the system, the data and the API."><span class="say"><b>Solution Architect</b>Designs the system, the data and the API.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#2CCFE8;--i:3" aria-label="UI/UX Designer: Designs every screen and how they connect."><span class="say"><b>UI/UX Designer</b>Designs every screen and how they connect.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#93A0FF;--i:4" aria-label="Staffing Planner: Works out which roles the job needs."><span class="say"><b>Staffing Planner</b>Works out which roles the job needs.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#2ED3BF;--i:5" aria-label="Technical Recruiter: Sets up the agents for those roles."><span class="say"><b>Technical Recruiter</b>Sets up the agents for those roles.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#FF9142;--i:6" aria-label="Scrum Master: Cuts the work into small user stories."><span class="say"><b>Scrum Master</b>Cuts the work into small user stories.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#AD8BFF;--i:7" aria-label="Tech Lead: Checks the plan, then reviews the code."><span class="say"><b>Tech Lead</b>Checks the plan, then reviews the code.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#FF6464;--i:8" aria-label="Software Engineer: Writes the code, one story at a time."><span class="say"><b>Software Engineer</b>Writes the code, one story at a time.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    <button type="button" style="--c:#FFB52E;--i:9" aria-label="Quality Assurance: Tests each story before it counts as done."><span class="say"><b>Quality Assurance</b>Tests each story before it counts as done.</span><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></button>
+    </div>
+  </section>
+
+  <div class="slabs" id="how">
+    <h2 class="vh">How Autonoma works</h2>
+    <section class="slab" style="--bg:#5B9BFF"><div class="in"><div class="txt"><h3>It asks before it builds</h3><p>The Business Analyst interviews you like a good colleague would. Rough answers are fine.</p></div><div class="stage" style="--c:#5B9BFF"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app "><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Analyst chat</span></div><div class="app-body"><p class="msg me a" style="--d:0">I want to build: <span data-idea>Recipe planner</span></p>
+<p class="msg a" style="--d:1">Nice. Who will use it?</p>
+<p class="msg me a" style="--d:2">People like me, on their phones.</p>
+<p class="msg a" style="--d:3">What must it do on day one?</p>
+<p class="msg me a" style="--d:4">Save things, find them fast, share a list.</p>
+<p class="msg a" style="--d:5">Got it. I’m writing the requirements now.</p></div></div></div></div></section>
+    <section class="slab" style="--bg:#C084FC"><div class="in"><div class="txt"><h3>Your answers become a plan</h3><p>The Product Manager writes the spec and shows which answer each point came from. Nothing moves until you approve it.</p></div><div class="stage" style="--c:#C084FC"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app "><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Product spec</span></div><div class="app-body"><h4 class="a" style="--d:0"><span data-idea>Recipe planner</span>: product spec</h4>
+<ul class="spec"><li class="a" style="--d:1">Sign in with an email<em>from answer 1</em></li><li class="a" style="--d:2">Save items and find them again<em>from answer 2</em></li><li class="a" style="--d:3">Share a list with someone<em>from answer 2</em></li><li class="a" style="--d:4">Works well on a phone<em>from answer 1</em></li></ul>
+<p class="stamp a" style="--d:6">Approved by you</p></div></div></div></div></section>
+    <section class="slab" style="--bg:#2DD496"><div class="in"><div class="txt"><h3>It draws before it codes</h3><p>The architect and the designer plan the system and the screens first, so the code has something to follow.</p></div><div class="stage" style="--c:#2DD496"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app "><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Architecture</span></div><div class="app-body"><svg class="plan" viewBox="0 0 480 300" role="img" aria-label="A system diagram: screens connect to an API, which connects to accounts and a database">
+<g class="wire"><path d="M140 150H196" pathLength="1"/><path d="M284 132L338 84" pathLength="1"/><path d="M284 168L338 216" pathLength="1"/></g>
+<g class="a" style="--d:0"><rect x="20" y="62" width="120" height="176" rx="14"/><rect class="f" x="36" y="82" width="88" height="26" rx="5"/><rect class="g" x="36" y="120" width="88" height="10" rx="5"/><rect class="g" x="36" y="138" width="62" height="10" rx="5"/><rect class="f" x="36" y="196" width="88" height="22" rx="11"/><text x="80" y="266">Screens</text></g>
+<g class="a" style="--d:2"><rect x="196" y="112" width="88" height="76" rx="14"/><text x="240" y="157" class="big">API</text></g>
+<g class="a" style="--d:4"><rect x="338" y="46" width="122" height="66" rx="14"/><text x="399" y="85">Accounts</text></g>
+<g class="a" style="--d:5"><path d="M338 196c0-20 122-20 122 0v52c0 20-122 20-122 0zM338 196c0 20 122 20 122 0"/><text x="399" y="242">Database</text></g></svg></div></div></div></div></section>
+    <section class="slab" style="--bg:#93A0FF"><div class="in"><div class="txt"><h3>It builds its own team</h3><p>You see who is needed, for how long and what it may cost. Then you say yes, or no.</p></div><div class="stage" style="--c:#93A0FF"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app "><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Team plan</span></div><div class="app-body"><ul class="seats"><li class="a" style="--d:0"><b>Engineer</b><span>Weeks 1 to 6</span><i style="--w:100%"></i></li><li class="a" style="--d:1"><b>Quality Assurance</b><span>Weeks 2 to 6</span><i style="--w:80%;--x:20%"></i></li><li class="a" style="--d:2"><b>DevOps</b><span>Weeks 1 to 3</span><i style="--w:50%"></i></li></ul>
+<div class="yes a" style="--d:4"><span>Team and budget</span><b>You approve</b></div></div></div></div></div></section>
+    <section class="slab" style="--bg:#FF6464"><div class="in"><div class="txt"><h3>Then it writes real code</h3><p>Engineers work story by story. Every file is open for you to read and change.</p></div><div class="stage" style="--c:#FF6464"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app dark"><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Code</span></div><div class="app-body"><pre><code class="ln c" style="--d:0"># Story 4: save an item</code><code class="ln " style="--d:1">def save_item(user, name):</code><code class="ln " style="--d:2">    if not name.strip():</code><code class="ln " style="--d:3">        raise ValueError("Name needed")</code><code class="ln " style="--d:4">    return db.insert("items",</code><code class="ln " style="--d:5">        owner=user.id, name=name)</code><code class="ln c" style="--d:6"># and the test for it</code><code class="ln " style="--d:7">def test_save_item(self):</code><code class="ln " style="--d:8">    item = save_item(self.user, "Tea")</code><code class="ln " style="--d:9">    self.assertEqual(item.name, "Tea")</code></pre><p class="term a" style="--d:11">Tests passed. Sending to review.</p></div></div></div></div></section>
+    <section class="slab" style="--bg:#FFB52E"><div class="in"><div class="txt"><h3>And it doesn’t trust itself</h3><p>Each story passes four checks. Fail one and it goes back to the engineer.</p></div><div class="stage" style="--c:#FFB52E"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app "><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Checks</span></div><div class="app-body"><p class="story">Story 4: save an item</p><ol class="gates" id="gates"><li data-s="ok"><b>Automatic tests</b><span>Passed</span></li><li data-s="ok"><b>Tech Lead review</b><span>Passed</span></li><li data-s="ok"><b>Quality Assurance</b><span>Passed</span></li><li data-s="ok"><b>The Judge</b><span>Passed</span></li></ol><p class="verdict" id="verdict" data-s="ok">Story done</p></div></div></div></div></section>
+    <section class="slab" style="--bg:#2ED3BF"><div class="in"><div class="txt"><h3>You get the whole app</h3><p>It arrives as one zip you can start with a double-click.</p></div><div class="stage" style="--c:#2ED3BF"><svg class="bot peek" viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg><div class="app "><div class="app-top"><i>A</i><b data-idea>Recipe planner</b><span>Delivery</span></div><div class="app-body"><ul class="files"><li class="a" style="--d:0"><b>Start on Mac</b><span>double-click to run</span></li><li class="a" style="--d:1"><b>Start on Windows</b><span>double-click to run</span></li><li class="a" style="--d:2"><b>The guide</b><span>one page</span></li><li class="a" style="--d:3"><b>All the code</b><span>yours to keep and edit</span></li></ul>
+<p class="zip a" style="--d:5"><span data-slug>recipe-planner</span>.zip</p></div></div></div></div></section>
+  </div>
+
+  <section class="real" id="app">
+    <div class="wrap">
+      <h2>This is the office</h2>
+      <p>Every agent has a desk. See who is working, who is done and who is waiting for you. Open a desk to read the work or talk to the agent.</p>
+      <a class="big" href="preview.html">Walk around the real app</a>
+    </div>
+    <div class="tilt"><img src="img/office.webp" width="1920" height="1200" loading="lazy" alt="The Autonoma office screen: robot agents at their desks, each with a status and a document"></div>
+    <div class="wrap pair">
+      <div><h2>It starts with one form</h2><p>A name, a sentence, who it’s for. The analyst takes it from there.</p></div>
+      <img src="img/new-project.webp" width="1920" height="1200" loading="lazy" alt="The Autonoma screen for starting a new project">
+    </div>
+  </section>
+
+  <section class="roll" id="team">
+    <div class="wrap"><h2>Roll call</h2>
+    <ul>
+    <li style="--c:#5B9BFF"><h3>Business Analyst</h3><p>Interviews you and writes down what you need.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#C084FC"><h3>Product Manager</h3><p>Turns your answers into a product spec.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#2DD496"><h3>Solution Architect</h3><p>Designs the system, the data and the API.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#2CCFE8"><h3>UI/UX Designer</h3><p>Designs every screen and how they connect.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#93A0FF"><h3>Staffing Planner</h3><p>Works out which roles the job needs.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#2ED3BF"><h3>Technical Recruiter</h3><p>Sets up the agents for those roles.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#FF9142"><h3>Scrum Master</h3><p>Cuts the work into small user stories.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#AD8BFF"><h3>Tech Lead</h3><p>Checks the plan, then reviews the code.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#FF6464"><h3>Software Engineer</h3><p>Writes the code, one story at a time.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    <li style="--c:#FFB52E"><h3>Quality Assurance</h3><p>Tests each story before it counts as done.</p><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></li>
+    </ul></div>
+  </section>
+
+  <section class="brake">
+    <div class="wrap">
+      <h2>You hold the brake</h2>
+      <p>You set the budget. Drag to spend it and see what the robots do.</p>
+      <div class="three" id="three"><span style="--c:#FF6464"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#5B9BFF"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#2DD496"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#C084FC"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#2CCFE8"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#FF9142"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span></div>
+      <label class="vh" for="spend">Budget used</label>
+      <input id="spend" type="range" min="0" max="100" value="35">
+      <p class="read"><output id="pct" for="spend">35%</output><span id="mood" aria-live="polite">Everyone is working.</span></p>
+    </div>
+  </section>
+
+  <section class="yours">
+    <div class="wrap">
+      <h2>Your code. Your keys. Your computer.</h2>
+      <dl>
+        <div><dt>Saved on your machine</dt><dd>Projects live on your computer. The agents’ prompts, which can include your documents and code, go to the AI service you choose.</dd></div>
+        <div><dt>Bring your own key</dt><dd>Use Groq or OpenRouter and pay them directly, or run models on your own computer with Ollama.</dd></div>
+        <div><dt>No code needed</dt><dd>You answer questions and approve documents. If you do code, every file is open to you.</dd></div>
+        <div><dt>What it’s for</dt><dd>Web apps with pages, accounts, a database and an API. Ready-made parts cover things like logins, navigation and chatbots.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="end"><h2><span>Launching</span> <span>soon</span></h2><p>This website is just a demo. The app itself isn’t out yet, and everything you see here uses sample data.</p>
+    <a class="big" href="preview.html">Preview the app</a>
+    <div class="crowd mini" aria-hidden="true"><span style="--c:#5B9BFF;--i:0"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#C084FC;--i:1"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#2DD496;--i:2"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#2CCFE8;--i:3"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#93A0FF;--i:4"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#2ED3BF;--i:5"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#FF9142;--i:6"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#AD8BFF;--i:7"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#FF6464;--i:8"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span><span style="--c:#FFB52E;--i:9"><svg class="bot " viewBox="0 0 84 100" aria-hidden="true"><use href="#bot"/></svg></span></div>
+  </section>
+</main>
+<footer><span>Autonoma</span><span>A student project</span></footer>
+<script src="site.js"></script>
+</body>
+</html>
